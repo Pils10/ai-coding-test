@@ -1,5 +1,6 @@
 # ai-coding-test
-Testing automatic coding tool
+
+A test project for experimenting with automated coding tools.
 
 ## How to Run
 
